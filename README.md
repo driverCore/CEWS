@@ -38,4 +38,4 @@ A high-fidelity simulation platform for demonstrating RL-based cognitive jamming
 
 ## License
 
-This project is licensed under the DTR Attribution and Research Credit License. See [LICENSE](LICENSE) for the full text.
+This project is licensed under the DTR Attribution and Research Credit License. See [LICENSE](LICENSE) for the full text
